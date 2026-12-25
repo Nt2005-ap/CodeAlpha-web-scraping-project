@@ -38,7 +38,7 @@
 - There is no strong relation between Price and Rating, an expensive book does not mean a good rating
 
 ### How to Run:
-pip install pandas matplotlib seaborn
+pip install pandas matplotlib
 python visualization2.py
 
 ## Author
