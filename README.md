@@ -19,5 +19,28 @@
 - Most books are priced between £15 to £55
 - Data is well balanced across all ratings
 
+  ## Task 3 - Data Visualization
+
+- Tools Used: Python, Pandas, Matplotlib, Seaborn
+- File: visualization2.py
+- Total Books Analyzed: 200
+- Average Price: £34.8
+
+### Graphs Created:
+1. graph1_rating_bar.png - Books by Rating
+2. graph2_price_histogram.png - Price Distribution
+3. graph3_availability_pie.png - Availability of Books
+4. graph4_rating_price_box.png - Price by Rating
+
+### Key Findings:
+- 100% books In Stock hai
+- Sabse zyada books One Rating (49) wali hai
+- Price aur Rating me koi bada relation nahi hai, mehngi book ka matlab acchi rating nahi hai
+
+### How to Run:
+pip install pandas matplotlib seaborn
+python visualization2.py
+
 ## Author
 Nandan Tiwari - CSE Data Science
+
