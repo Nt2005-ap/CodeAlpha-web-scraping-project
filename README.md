@@ -33,9 +33,9 @@
 4. graph4_rating_price_box.png - Price by Rating
 
 ### Key Findings:
-- 100% books In Stock hai
-- Sabse zyada books One Rating (49) wali hai
-- Price aur Rating me koi bada relation nahi hai, mehngi book ka matlab acchi rating nahi hai
+- 100% books are In Stock
+- Maximum books are of One Rating (49 books)
+- There is no strong relation between Price and Rating, an expensive book does not mean a good rating
 
 ### How to Run:
 pip install pandas matplotlib seaborn
