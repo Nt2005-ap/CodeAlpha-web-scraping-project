@@ -21,7 +21,7 @@
 
   ## Task 3 - Data Visualization
 
-- Tools Used: Python, Pandas, Matplotlib, Seaborn
+- Tools Used: Python, Pandas, Matplotlib
 - File: visualization2.py
 - Total Books Analyzed: 200
 - Average Price: £34.8
